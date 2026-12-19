@@ -1,5 +1,12 @@
 ## Hello there 👋
 
+My name is Ernie Tham, and I'm a Master of Marine Biology student at James Cook University. I'm a certified PADI Divemaster and an avid underwater photographer.
+
+I have a passion for sharks and aspire to be an elasmobranchologist in the future. My interests mainly lie in shark biology, ecology and conservation. 
+
+Currently, my GitHub page showcases some of the projects I've taken in the subject MB5370: Techniques for Marine Science 1, which aims to develop programming skills that are highly applicable to the marine science field. As someone who is relatively inexperienced with coding, this subject has introduced me to R, JavaScript and UNIX shell scripting, which proved to be challenging and rewarding.
+
+To see more of learn more about my project work for MB5370, feel free to visit my [ePortfolio](https://sites.google.com/view/ernietham/home). 
 <!--
 **ErnieTham/ErnieTham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
