@@ -1,4 +1,6 @@
-## Hello there 👋
+## Hello!👋
+
+![Shark_Hello_gif](Shark_Hello.gif)
 
 My name is Ernie Tham, and I'm a Master of Marine Biology student at James Cook University. I'm a certified PADI Divemaster and an avid underwater photographer.
 
